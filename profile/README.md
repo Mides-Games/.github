@@ -48,5 +48,4 @@ The team responsible for building, maintaining and scaling all Mides Games syste
 ---
 
 <p align="center"><sub>All rights reserved to Mides Projects LLC ®</sub></p>
-aaa
-<div align="center">
+
